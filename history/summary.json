@@ -45,19 +45,19 @@
     "url": "https://atlas-fab.lexile.com/free/books/9780590353427",
     "icon": "https://icons.duckduckgo.com/ip3/atlas-fab.lexile.com.ico",
     "slug": "lexile",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 212,
-    "timeDay": 69,
-    "timeWeek": 185,
+    "timeDay": 111,
+    "timeWeek": 186,
     "timeMonth": 191,
     "timeYear": 212,
     "dailyMinutesDown": {
-      "2026-12-20": 0
+      "2026-12-20": 5
     }
   },
   {
