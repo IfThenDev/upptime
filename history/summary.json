@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
-    "time": 678,
-    "timeDay": 549,
-    "timeWeek": 552,
-    "timeMonth": 451,
-    "timeYear": 678,
+    "time": 677,
+    "timeDay": 452,
+    "timeWeek": 540,
+    "timeMonth": 453,
+    "timeYear": 677,
     "dailyMinutesDown": {
       "2026-09-12": 170,
       "2026-09-26": 5,
@@ -34,8 +34,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 487,
-    "timeDay": 470,
-    "timeWeek": 533,
+    "timeDay": 484,
+    "timeWeek": 527,
     "timeMonth": 487,
     "timeYear": 487,
     "dailyMinutesDown": {}
@@ -47,18 +47,16 @@
     "slug": "lexile",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 209,
-    "timeDay": 190,
-    "timeWeek": 174,
+    "timeDay": 191,
+    "timeWeek": 175,
     "timeMonth": 186,
     "timeYear": 209,
-    "dailyMinutesDown": {
-      "2026-12-21": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "IfThenDev",
@@ -71,11 +69,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 296,
-    "timeDay": 197,
+    "time": 295,
+    "timeDay": 247,
     "timeWeek": 249,
-    "timeMonth": 241,
-    "timeYear": 296,
+    "timeMonth": 242,
+    "timeYear": 295,
     "dailyMinutesDown": {}
   }
 ]
